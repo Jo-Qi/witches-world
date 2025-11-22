@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <title>霍格华兹新学期 · 互动视觉小说</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 字体可以用一点中世纪味道的 serif -->
+</head>
+<body>
+  <div id="app">
+    <header class="game-header">
+      <h1>霍格华兹新学期</h1>
+      <div class="house-tendency">
+        <span>勇气: <span id="stat-courage">0</span></span>
+        <span>谨慎: <span id="stat-caution">0</span></span>
+        <span>合作: <span id="stat-coop">0</span></span>
+        <span>独行: <span id="stat-solo">0</span></span>
+        <span>感性: <span id="stat-emotion">0</span></span>
+        <span>理性: <span id="stat-reason">0</span></span>
+      </div>
+      <div class="save-load">
+        <button id="btn-save">存档</button>
+        <button id="btn-load">读档</button>
+      </div>
+    </header>
+
+    <main class="game-main">
+      <div class="scroll-frame">
+        <div class="character-panel">
+          <img id="character-portrait" src="assets/characters/student_default.png" alt="角色立绘">
+          <div id="character-name" class="character-name">？？？</div>
+        </div>
+
+        <div class="text-panel">
+          <div id="story-text" class="story-text">
+            正在载入霍格华兹的新学期……
+          </div>
+          <div id="choices" class="choices">
+            <!-- 这里会用 JS 填入按钮 -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <audio id="bgm" src="assets/bgm/hogwarts-theme.mp3" loop></audio>
+
+    <footer class="game-footer">
+      <button id="btn-toggle-bgm">BGM 开/关</button>
+      <span class="footer-tip">提示：你的选择会影响你的“学院气质”和结局。</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
